@@ -1,0 +1,15 @@
+{
+  "name": "codealpha-socialmedia-platform",
+  "version": "1.0.0",
+  "description": "A full stack social media platform built using Node.js, Express and SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "sql.js": "^1.13.0"
+  }
+}
